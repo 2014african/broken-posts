@@ -7,6 +7,7 @@ Route::get('/', function () {
     return view('welcome');
 });
 
+Route::post('posts', [PostController::class, 'create']);
 Route::get('posts', [PostController::class, 'index']);
 Route::post('posts', [PostController::class, 'store']);
 Route::get('posts/{id}/edit', [PostController::class, 'edit']);
